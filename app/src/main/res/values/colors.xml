@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identidad Visual Editorial: Marfil, Tinta y Terracota -->
+    <color name="bg_ivory">#F7F4ED</color>
+    <color name="bg_ivory_surface">#FFFFFF</color>
+    <color name="bg_ivory_alt">#EFECE3</color>
+    <color name="bg_ivory_subtle">#F2EFE8</color>
+
+    <!-- Tipografía y Tinta -->
+    <color name="text_ink">#182431</color>
+    <color name="text_ink_secondary">#46545F</color>
+    <color name="text_ink_muted">#8293A0</color>
+    <color name="text_on_terracotta">#FFFFFF</color>
+
+    <!-- Colores Específicos para Encabezado Claro -->
+    <color name="header_title">#182431</color>
+    <color name="header_subtitle">#46545F</color>
+    <color name="header_institution">#46545F</color>
+    <color name="header_badge_terracotta">#9A3B24</color>
+
+    <!-- Acento Terracota -->
+    <color name="accent_terracotta">#A0412F</color>
+    <color name="accent_terracotta_dark">#7D2E20</color>
+    <color name="accent_terracotta_light">#BF5440</color>
+    <color name="accent_terracotta_container">#F8ECE9</color>
+    <color name="accent_terracotta_stroke">#EAC7C0</color>
+
+    <!-- Superficies Planas y Separadores Finos -->
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_card_stroke">#E8E2D5</color>
+    <color name="divider_fine">#E8E2D5</color>
+    <color name="divider_subtle">#EFECE5</color>
+
+    <!-- Navegación Inferior Editorial -->
+    <color name="nav_bar_bg">#F7F4ED</color>
+    <color name="nav_bar_stroke">#E8E2D5</color>
+    <color name="nav_active_pill">#F5E8E4</color>
+    <color name="nav_active_text">#A0412F</color>
+    <color name="nav_inactive_text">#6C7D8C</color>
+
+    <!-- Chips de Categoría Editorial -->
+    <color name="chip_bg_terracotta">#F8ECE9</color>
+    <color name="chip_text_terracotta">#A0412F</color>
+
+    <!-- Fechas de Tarjetas -->
+    <color name="card_date_text">#46545F</color>
+
+    <!-- Reproductor y Overlays -->
+    <color name="play_overlay_bg">#C8182431</color>
+    <color name="youtube_red">#CC181E</color>
+
+    <!-- Estados de Feedback -->
+    <color name="state_error">#BA1A1A</color>
+    <color name="state_error_bg">#FDF2F2</color>
+    <color name="state_error_stroke">#F5C6C6</color>
+
+    <!-- Compatibilidad de nombres existentes -->
+    <color name="campus_bg">#F7F4ED</color>
+    <color name="petrol_primary">#A0412F</color>
+    <color name="petrol_primary_dark">#7D2E20</color>
+    <color name="petrol_primary_container">#F8ECE9</color>
+    <color name="text_primary">#182431</color>
+    <color name="text_secondary">#46545F</color>
+    <color name="text_tertiary">#46545F</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="nav_active">#A0412F</color>
+    <color name="nav_inactive">#6C7D8C</color>
+    <color name="nav_indicator_bg">#F5E8E4</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

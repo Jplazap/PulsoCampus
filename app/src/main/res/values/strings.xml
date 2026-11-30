@@ -1,0 +1,70 @@
+<resources>
+    <!-- Identidad de Marca: Pulso Campus UTEQ -->
+    <string name="app_name">Pulso Campus</string>
+    <string name="campus_institution">Universidad Técnica Estatal de Quevedo</string>
+    <string name="campus_tagline">Informativo Universitario Oficial</string>
+    <string name="campus_brand_uteq">UTEQ</string>
+    <string name="campus_brand_pulso">PULSO CAMPUS</string>
+    <string name="campus_dot">•</string>
+
+    <!-- Navegación -->
+    <string name="nav_noticias">Noticias</string>
+    <string name="nav_revistas">Revistas</string>
+    <string name="nav_videos">Videos</string>
+
+    <!-- Títulos y Descripciones de Secciones -->
+    <string name="section_noticias_title">Noticias del Campus</string>
+    <string name="section_noticias_desc">Acontecimientos, investigaciones y vida académica.</string>
+    <string name="section_revistas_title">Revistas UTEQ</string>
+    <string name="section_revistas_desc">Publicaciones científicas arbitradas e investigación.</string>
+    <string name="section_videos_title">Resumen Semanal</string>
+    <string name="section_videos_desc">Las actividades destacadas de la semana en video.</string>
+
+    <!-- Subtítulos de bloques -->
+    <string name="title_featured_news">Noticia Destacada</string>
+    <string name="title_latest_news">Más Noticias</string>
+    <string name="title_featured_video">Resumen Destacado</string>
+    <string name="title_other_videos">Otros Resúmenes</string>
+
+    <!-- Acciones -->
+    <string name="action_read_news">Leer noticia</string>
+    <string name="action_open_magazine">Abrir edición</string>
+    <string name="action_watch_youtube">Ver en YouTube</string>
+    <string name="action_play_video">Reproducir video</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_use_sample">Ver contenido de muestra</string>
+    <string name="action_back">← Volver</string>
+    <string name="action_back_simple">Volver</string>
+    <string name="action_previous_page">Anterior</string>
+    <string name="action_next_page">Siguiente</string>
+    <string name="action_return_to_list">Volver a la lista</string>
+
+    <!-- Indicador de Páginas PDF -->
+    <string name="page_indicator">Página %1$d de %2$d</string>
+    <string name="page_indicator_loading">Cargando páginas…</string>
+
+    <!-- Badges y Etiquetas -->
+    <string name="badge_featured">DESTACADA</string>
+    <string name="badge_youtube">YOUTUBE</string>
+
+    <!-- Estados -->
+    <string name="state_loading">Cargando publicaciones…</string>
+    <string name="state_loading_pdf">Descargando edición digital…</string>
+    <string name="state_loading_video">Cargando reproductor oficial…</string>
+    <string name="state_empty_noticias">No hay noticias disponibles en este momento.</string>
+    <string name="state_empty_revistas">No se encontraron ediciones de revistas publicadas.</string>
+    <string name="state_empty_videos">No se encontraron videos de resumen disponibles.</string>
+    <string name="state_error">No fue posible conectar con el servidor institucional.</string>
+    <string name="state_error_noticia_webview">No se pudo cargar la noticia oficial de la UTEQ.</string>
+    <string name="state_error_noticia_insegura">La dirección no pertenece al dominio oficial seguro de la UTEQ (HTTPS).</string>
+    <string name="state_error_pdf">No se pudo cargar el documento PDF de la revista.</string>
+    <string name="state_error_video_no_disponible">Este video no está disponible dentro de la app</string>
+
+    <!-- Accesibilidad -->
+    <string name="cd_featured_image">Fotografía principal de la noticia destacada</string>
+    <string name="cd_news_thumb">Miniatura de la noticia</string>
+    <string name="cd_magazine_cover">Portada de la revista</string>
+    <string name="cd_video_thumb">Miniatura del resumen en video</string>
+    <string name="cd_play_video">Reproducir video</string>
+    <string name="cd_back">Regresar a la pantalla anterior</string>
+</resources>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_gold">#F5B544</color>
+    <color name="surface_variant">#E8EFF1</color>
+    <string name="campus_badge">UTEQ INFORMATIVO</string>
+    <string name="action_read_featured">Leer noticia</string>
+    <string name="action_read_more">Leer más</string>
+    <string name="badge_digital_edition">Edición digital</string>
+</resources>

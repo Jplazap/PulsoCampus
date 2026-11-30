@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/headerContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_menu_header"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:paddingTop="18dp"
+    android:paddingBottom="18dp">
+
+    <!-- Fila Superior: Marca Institucional -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Etiqueta UTEQ INFORMATIVO: terracota oscuro #9A3B24, 12sp, seminegrita -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/campus_badge"
+            android:textColor="@color/header_badge_terracotta"
+            android:textSize="12sp"
+            android:textFontWeight="600"
+            android:textStyle="bold"
+            android:letterSpacing="0.08" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:text="@string/campus_dot"
+            android:textColor="@color/header_institution"
+            android:textSize="12sp" />
+
+        <!-- Nombre de la universidad: gris oscuro #46545F, 14sp -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/campus_institution"
+            android:textColor="@color/header_institution"
+            android:textSize="14sp"
+            android:fontFamily="sans-serif"
+            android:ellipsize="end"
+            android:maxLines="1" />
+
+    </LinearLayout>
+
+    <!-- Título Principal Pulso Campus: tinta #182431 -->
+    <TextView
+        android:id="@+id/txtHeaderTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/app_name"
+        android:textColor="@color/header_title"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        android:letterSpacing="0.01" />
+
+    <!-- Subtítulo Dinámico según la sección: gris oscuro #46545F, 14sp -->
+    <TextView
+        android:id="@+id/txtHeaderSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/section_noticias_desc"
+        android:textColor="@color/header_subtitle"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif"
+        android:lineSpacingExtra="2dp" />
+
+    <!-- Divisor decorativo terracota fino -->
+    <View
+        android:layout_width="44dp"
+        android:layout_height="2dp"
+        android:layout_marginTop="12dp"
+        android:background="@color/accent_terracotta" />
+
+</LinearLayout>

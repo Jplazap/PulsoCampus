@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottomNavContainer"
+    android:layout_width="match_parent"
+    android:layout_height="66dp"
+    android:orientation="horizontal"
+    android:baselineAligned="false"
+    android:background="@drawable/bg_bottom_nav_bar"
+    android:elevation="12dp"
+    android:gravity="center">
+
+    <!-- Pestaña Noticias -->
+    <LinearLayout
+        android:id="@+id/navItemNoticias"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+
+        <LinearLayout
+            android:id="@+id/navPillNoticias"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:background="@drawable/bg_nav_active_indicator">
+
+            <ImageView
+                android:id="@+id/navIconNoticias"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_nav_news"
+                app:tint="@color/petrol_primary"
+                android:contentDescription="@string/nav_noticias" />
+
+            <TextView
+                android:id="@+id/navTextNoticias"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="@string/nav_noticias"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/petrol_primary" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Pestaña Revistas -->
+    <LinearLayout
+        android:id="@+id/navItemRevistas"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+
+        <LinearLayout
+            android:id="@+id/navPillRevistas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:background="@null">
+
+            <ImageView
+                android:id="@+id/navIconRevistas"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_nav_magazines"
+                app:tint="@color/nav_inactive"
+                android:contentDescription="@string/nav_revistas" />
+
+            <TextView
+                android:id="@+id/navTextRevistas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="@string/nav_revistas"
+                android:textSize="12sp"
+                android:textStyle="normal"
+                android:textColor="@color/nav_inactive" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Pestaña Videos -->
+    <LinearLayout
+        android:id="@+id/navItemVideos"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+
+        <LinearLayout
+            android:id="@+id/navPillVideos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:background="@null">
+
+            <ImageView
+                android:id="@+id/navIconVideos"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_nav_videos"
+                app:tint="@color/nav_inactive"
+                android:contentDescription="@string/nav_videos" />
+
+            <TextView
+                android:id="@+id/navTextVideos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="@string/nav_videos"
+                android:textSize="12sp"
+                android:textStyle="normal"
+                android:textColor="@color/nav_inactive" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

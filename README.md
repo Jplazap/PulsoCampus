@@ -2,6 +2,13 @@
 
 Pulso Campus es una aplicación nativa para Android que reúne noticias, revistas mensuales y resúmenes semanales en video de la Universidad Técnica Estatal de Quevedo (UTEQ). La aplicación consulta las publicaciones en Supabase y abre sus enlaces oficiales en el navegador o en YouTube.
 
+<img width="1224" height="629" alt="image" src="https://github.com/user-attachments/assets/599f82a2-5d49-41a6-88e3-615e31485b97" />
+
+<img width="1187" height="685" alt="image" src="https://github.com/user-attachments/assets/0882ac83-370b-46ff-a09d-686e7bc8e4c9" />
+
+<img width="1167" height="654" alt="image" src="https://github.com/user-attachments/assets/c032b64a-4e6f-4b60-8263-b7d91035ec1a" />
+
+Enlace informe: file:///C:/Users/Sala304_PC24/Downloads/Informe_Pulso_Campus_Actividad.pdf 
 ## Funciones
 
 | Sección | Contenido | Orden |
